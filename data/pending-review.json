@@ -10,21 +10,20 @@
       "source": "sepah",
       "loc": null,
       "loc_raw_text": "جزیره لارک",
-      "target": "جزیره لارک",
+      "target": "نامشخص",
       "weapon": "نامشخص",
-      "outcome": "شهادت و مجروحیت چند رزمندگان و هموطنان",
-      "time": "۱۴۰۵-۰۸-۰۸ شهريور ۲۳:۲۸",
+      "outcome": "نامشخص",
+      "time": "۲۳:۲۸",
       "dateG": "2026-08-30",
       "dateP": "۸ شهریور ۱۴۰۵",
       "code": "37135"
     },
     "errors": [
-      "loc is null",
-      "invalid time field value: ۱۴۰۵-۰۸-۰۸ شهريور ۲۳:۲۸"
+      "loc is null"
     ],
     "added_at": "2026-08-30T20:14:32.213Z",
     "issue_number": 58,
-    "last_checked_at": "2026-11-29T14:43:11.582Z",
+    "last_checked_at": "2026-11-29T23:28:03.209Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -54,26 +53,28 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/37141/وحدت-اسلامی-نه-یک-تاکتیک-مقطعی-بلکه-راهبردی-دائمی-و-ضامن-اقتدار-امت-اسلام-است-شکست-هیمنه-پوشالی-استکبار-حاصل-ایستادگی-و-یکپارچگی-ملت-ایران-است",
     "pubDate": "31 Aug 2026 00:17:16 +0330",
     "raw_extraction": {
-      "wave": "—",
-      "force": "unknown",
+      "wave": "force",
+      "force": "naval",
       "source": "sepah",
       "loc": null,
-      "loc_raw_text": "کرمانشاه، ایرانشهر",
-      "target": "نامشخص",
+      "loc_raw_text": "استان کرمانشاه",
+      "target": "enemy",
       "weapon": "نامشخص",
-      "outcome": "نامشخص",
-      "time": "1405-06-09",
+      "outcome": "hegemony_broken",
+      "time": "دوشنبه ۰۹ شهریور ۱۴۰۵ - ۰۰:۱۷",
       "dateG": "2026-08-30",
       "dateP": "۸ شهریور ۱۴۰۵",
       "code": "37141"
     },
     "errors": [
+      "wave contains disallowed characters: force",
       "loc is null",
-      "invalid time field value: 1405-06-09"
+      "time field's embedded date doesn't match this event's date (dateP=۸ شهریور ۱۴۰۵): دوشنبه ۰۹ شهریور ۱۴۰۵ - ۰۰:۱۷",
+      "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
     ],
     "added_at": "2026-08-31T02:11:31.394Z",
     "issue_number": 60,
-    "last_checked_at": "2026-11-29T14:43:38.435Z",
+    "last_checked_at": "2026-11-29T23:28:43.604Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -102,13 +103,28 @@
     "link": "https://sepahnews.ir/fa/news/37182/مرکز-تعمیراتی-و-انبارهای-تجهیزات-فنی-ارتش-تروریست-آمریکا-در-اربیل-و-سامانه-هدایت-بالن-جاسوسی-آمریکا-در-پایگاه-منهدم-شد-مخازن-سوخت-این-پایگاه-به-آتش-کشیده-و-تعدادی-از-متجاوزان-به-هلاکت-رسیدند",
     "guid": "sepah:https://sepahnews.ir/fa/news/37182/مرکز-تعمیراتی-و-انبارهای-تجهیزات-فنی-ارتش-تروریست-آمریکا-در-اربیل-و-سامانه-هدایت-بالن-جاسوسی-آمریکا-در-پایگاه-منهدم-شد-مخازن-سوخت-این-پایگاه-به-آتش-کشیده-و-تعدادی-از-متجاوزان-به-هلاکت-رسیدند",
     "pubDate": "02 Sep 2026 03:23:26 +0330",
-    "raw_extraction": null,
+    "raw_extraction": {
+      "wave": "public_relations",
+      "force": "ground",
+      "source": "sepah",
+      "loc": null,
+      "loc_raw_text": "اربیل",
+      "target": "پایگاه آمریکایی در اربیل و سامانه هدایتالنجاسوسی آمریکا",
+      "weapon": "موشکی و پهپادی",
+      "outcome": "نابود و آتش‌کشی",
+      "time": "۱۱ شهريور ۱۴۰۵ - ۰۳:۲۳",
+      "dateG": "2026-09-01",
+      "dateP": "۱۰ شهریور ۱۴۰۵",
+      "code": "37182"
+    },
     "errors": [
-      "extraction failed: OpenRouter response had no message content"
+      "wave contains disallowed characters: public_relations",
+      "loc is null",
+      "invalid time field value: ۱۱ شهريور ۱۴۰۵ - ۰۳:۲۳"
     ],
     "added_at": "2026-09-02T01:52:53.595Z",
     "issue_number": 63,
-    "last_checked_at": "2026-11-29T14:44:25.058Z",
+    "last_checked_at": "2026-11-29T23:29:04.147Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -138,25 +154,26 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/37392/آشیانه-تعمیر-و-نگهداری-آماده-سازی-و-محل-استقرار-جنگنده-های-f-35-f-16-f-15-و-شلتر-جنگنده-ها-مورد-هدف-قرارگرفت",
     "pubDate": "09 Sep 2026 02:07:10 +0330",
     "raw_extraction": {
-      "wave": "تنبیه متجاوز",
+      "wave": "عملیات تنبیه متجاوز با رمز «یاحیدر کرار»",
       "force": "aerospace",
       "source": "sepah",
       "loc": "alAzraq",
       "loc_raw_text": "پایگاه آمریکائی الازرق اردن",
-      "target": "پایگاه آمریکائی الازرق اردن",
-      "weapon": "موشک بالستیک سوخت جامد و مایع",
-      "outcome": "شکست خورده",
+      "target": "آشیانه تعمیر و نگهداری، آماده‌سازی و محل استقرار جنگنده‌های F-35، F-16، F-15 و شلتر جنگنده‌ها",
+      "weapon": "موشک‌های بالستیک سوخت جامد و مایع",
+      "outcome": "خسارات سنگین به دشمن وارد شد",
       "time": "چهارشنبه ۱۸ شهريور ۱۴۰۵ - ۰۲:۰۷",
       "dateG": "2026-09-08",
       "dateP": "۱۷ شهریور ۱۴۰۵",
       "code": "37392"
     },
     "errors": [
+      "wave contains disallowed characters: عملیات تنبیه متجاوز با رمز «یاحیدر کرار»",
       "time field's embedded date doesn't match this event's date (dateP=۱۷ شهریور ۱۴۰۵): چهارشنبه ۱۸ شهريور ۱۴۰۵ - ۰۲:۰۷"
     ],
     "added_at": "2026-09-09T02:04:27.708Z",
     "issue_number": 69,
-    "last_checked_at": "2026-11-29T14:48:05.314Z",
+    "last_checked_at": "2026-11-29T23:29:08.239Z",
     "loc_candidates": [
       {
         "id": "princeHassan",
@@ -186,26 +203,26 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/38105/خون-شهدا-همچنان-حیات-بخش-جامعه-و-عامل-شکست-نقشه-های-دشمن-است",
     "pubDate": "23 Sep 2026 02:17:45 +0330",
     "raw_extraction": {
-      "wave": "نصر ۲",
-      "force": "unknown",
+      "wave": "عملیات والفجر ۸",
+      "force": "aerospace",
       "source": "sepah",
       "loc": null,
-      "loc_raw_text": null,
-      "target": "مراکز نظامی و مجموعه‌های موشکی و پهپادی",
-      "weapon": "موشک",
-      "outcome": "نامشخص",
-      "time": "جنگ اخیر",
+      "loc_raw_text": "محل استقرار تعدادی از رزمندگان",
+      "target": "نیروهای در حال نماز و رزمندگان",
+      "weapon": "گلوله خمپاره‌ای",
+      "outcome": "کمتری از نیروها به شهادت رسیدند یا مجروح شدند، از جمله نوجوان حسین",
+      "time": "در جریان عملیات والفجر ۸، پس از اقامه نماز",
       "dateG": "2026-09-22",
       "dateP": "۳۱ شهریور ۱۴۰۵",
       "code": "38105"
     },
     "errors": [
       "loc is null",
-      "invalid time field value: جنگ اخیر"
+      "invalid time field value: در جریان عملیات والفجر ۸، پس از اقامه نماز"
     ],
     "added_at": "2026-09-23T02:29:30.905Z",
     "issue_number": 71,
-    "last_checked_at": "2026-11-29T14:48:09.775Z",
+    "last_checked_at": "2026-11-29T23:29:33.688Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -240,18 +257,18 @@
       "force": "ground",
       "source": "sepah",
       "loc": null,
-      "loc_raw_text": "شهرستان پاکدشت",
+      "loc_raw_text": "پاکدشت",
       "target": "مهمات عمل‌نکرده",
-      "weapon": "عملیات فنی",
+      "weapon": "عملیات فنی انهدام",
       "outcome": "انهدام پنج مهمات عمل‌نکرده",
-      "time": "یکشنبه ۳ آبان ۱۴۰۵ ساعت ۱۱",
+      "time": "۱۴۰۵/۰۸/۰۳ ساعت ۱۱",
       "dateG": "2026-10-25",
       "dateP": "۳ آبان ۱۴۰۵",
       "code": "40277"
     },
     "errors": [
       "loc is null",
-      "invalid time field value: یکشنبه ۳ آبان ۱۴۰۵ ساعت ۱۱"
+      "invalid time field value: ۱۴۰۵/۰۸/۰۳ ساعت ۱۱"
     ],
     "added_at": "2026-10-25T20:09:43.953Z",
     "issue_number": 76,
@@ -277,7 +294,7 @@
         "distance": 5
       }
     ],
-    "last_checked_at": "2026-11-29T14:48:37.368Z"
+    "last_checked_at": "2026-11-29T23:29:52.146Z"
   },
   {
     "title": "دشمن به سمتی حمله می کند که آزارش میدهد",
@@ -286,11 +303,11 @@
     "pubDate": "28 Oct 2026 10:53:29 +0330",
     "raw_extraction": {
       "wave": "—",
-      "force": "unknown",
+      "force": "ground",
       "source": "sepah",
       "loc": null,
       "loc_raw_text": "شهرستان فیروزآباد",
-      "target": "نامشخص",
+      "target": "روحانیت و سپاه",
       "weapon": "نامشخص",
       "outcome": "نامشخص",
       "time": "چهارشنبه ۰۶ آبان ۱۴۰۵ - ۱۰:۵۳",
@@ -304,7 +321,7 @@
     ],
     "added_at": "2026-10-28T11:49:36.308Z",
     "issue_number": 77,
-    "last_checked_at": "2026-11-29T14:48:59.041Z",
+    "last_checked_at": "2026-11-29T23:31:16.338Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -335,15 +352,15 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/41732/رادار-سایت-پدافندی-آمریکا-در-پایگاه-بالگردی-الرفاع-بحرین-با-شش-فروند-پهپادمورد-هدف-قرار-گرفت",
     "pubDate": "15 Nov 2026 07:45:59 +0330",
     "raw_extraction": {
-      "wave": "—",
       "force": "aerospace",
-      "source": "sepah",
       "loc": "rifa",
       "loc_raw_text": "پایگاه بالگردی الرفاع بحرین",
+      "outcome": "اصابت دقیق و موفق پهپادها؛ رادار سایت پدافندی آمریکا هدف قرار گرفت (صدای اصابت در مناطق مختلف بحرین شنیده شد)",
+      "source": "sepah",
       "target": "رادار سایت پدافندی آمریکا",
-      "weapon": "پهپاد",
-      "outcome": "اصابت دقیق و موفق",
       "time": "یکشنبه ۲۴ آبان ۱۴۰۵ - ۰۷:۴۵",
+      "wave": "دومین مرحله",
+      "weapon": "شش فروند پهپاد",
       "dateG": "2026-11-15",
       "dateP": "۲۴ آبان ۱۴۰۵",
       "code": "41732"
@@ -353,6 +370,6 @@
     ],
     "added_at": "2026-11-15T13:11:28.199Z",
     "issue_number": 78,
-    "last_checked_at": "2026-11-29T14:49:04.152Z"
+    "last_checked_at": "2026-11-29T23:31:20.408Z"
   }
 ]
