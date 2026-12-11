@@ -5,26 +5,26 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/37135/تجاوز-دشمن-تروریست-در-جزیره-لارک-همراه-با-تنبیه-متجاوز-پاسخ-داده-خواهد-شد",
     "pubDate": "30 Aug 2026 23:28:01 +0330",
     "raw_extraction": {
+      "wave": "—",
       "force": "unknown",
+      "source": "sepah",
       "loc": null,
       "loc_raw_text": "جزیره لارک",
-      "outcome": "شهادت و مجروحیت تنی چند از رزمندگان و هموطنانمان؛ پاسخ و تنبیه متجاوز وعده داده شده است",
-      "source": "sepah",
       "target": "جزیره لارک",
-      "time": "۲۳:۲۸",
-      "wave": "—",
-      "weapon": "",
+      "weapon": "نامشخص",
+      "outcome": "شهادت و مجروحیت تنی چند از رزمندگان و هموطنان",
+      "time": "۱۴۰۵/۰۶/۰۸ ۲۳:۲۸",
       "dateG": "2026-08-30",
       "dateP": "۸ شهریور ۱۴۰۵",
       "code": "37135"
     },
     "errors": [
-      "missing/empty required field: weapon",
-      "loc is null"
+      "loc is null",
+      "invalid time field value: ۱۴۰۵/۰۶/۰۸ ۲۳:۲۸"
     ],
     "added_at": "2026-08-30T20:14:32.213Z",
     "issue_number": 58,
-    "last_checked_at": "2026-12-10T11:57:14.122Z",
+    "last_checked_at": "2026-12-11T05:08:04.896Z",
     "loc_candidates": [
       {
         "id": "rifa",
@@ -59,22 +59,22 @@
       "force": "unknown",
       "source": "sepah",
       "loc": null,
-      "loc_raw_text": "کرمانشاه، میدان فردوسی",
-      "target": "نامشخص",
+      "loc_raw_text": "استان کرمانشاه",
+      "target": "استکبار",
       "weapon": "نامشخص",
-      "outcome": "نامشخص",
-      "time": "1405/06/09",
+      "outcome": "شکست",
+      "time": "دوشنبه ۰۹ شهريور ۱۴۰۵ - ۰۰:۱۷",
       "dateG": "2026-08-30",
       "dateP": "۸ شهریور ۱۴۰۵",
       "code": "37141"
     },
     "errors": [
       "loc is null",
-      "invalid time field value: 1405/06/09"
+      "time field's embedded date doesn't match this event's date (dateP=۸ شهریور ۱۴۰۵): دوشنبه ۰۹ شهريور ۱۴۰۵ - ۰۰:۱۷"
     ],
     "added_at": "2026-08-31T02:11:31.394Z",
     "issue_number": 60,
-    "last_checked_at": "2026-12-10T11:57:40.407Z",
+    "last_checked_at": "2026-12-11T05:11:43.003Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -107,24 +107,25 @@
       "force": "ground",
       "loc": null,
       "loc_raw_text": "اربیل",
-      "outcome": "success",
+      "outcome": "center destroyed, surveillance system disabled, fuel depots burned, attackers killed",
       "source": "sepah",
-      "target": "American base in Erbil",
-      "time": "03:23",
-      "wave": "attack",
-      "weapon": "missile and aircraft",
+      "target": "American equipment storage and surveillance system",
+      "time": "چهارشنبه ۱۱ شهريور ۱۴۰۵ - ۰۳:۲۳",
+      "wave": "aerospace",
+      "weapon": "missile and UAV",
       "dateG": "2026-09-01",
       "dateP": "۱۰ شهریور ۱۴۰۵",
       "code": "37182"
     },
     "errors": [
-      "wave contains disallowed characters: attack",
+      "wave contains disallowed characters: aerospace",
       "loc is null",
+      "time field's embedded date doesn't match this event's date (dateP=۱۰ شهریور ۱۴۰۵): چهارشنبه ۱۱ شهريور ۱۴۰۵ - ۰۳:۲۳",
       "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
     ],
     "added_at": "2026-09-02T01:52:53.595Z",
     "issue_number": 63,
-    "last_checked_at": "2026-12-10T11:58:05.622Z",
+    "last_checked_at": "2026-12-11T05:12:09.997Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -153,13 +154,26 @@
     "link": "https://sepahnews.ir/fa/news/37392/آشیانه-تعمیر-و-نگهداری-آماده-سازی-و-محل-استقرار-جنگنده-های-f-35-f-16-f-15-و-شلتر-جنگنده-ها-مورد-هدف-قرارگرفت",
     "guid": "sepah:https://sepahnews.ir/fa/news/37392/آشیانه-تعمیر-و-نگهداری-آماده-سازی-و-محل-استقرار-جنگنده-های-f-35-f-16-f-15-و-شلتر-جنگنده-ها-مورد-هدف-قرارگرفت",
     "pubDate": "09 Sep 2026 02:07:10 +0330",
-    "raw_extraction": null,
+    "raw_extraction": {
+      "force": "aerospace",
+      "loc": "alAzraq",
+      "loc_raw_text": "پایگاه آمریکائی الازرق اردن",
+      "outcome": "مورد اصابت قرارگرفته و خسارات سنگینی به دشمن وارد آمده است",
+      "source": "sepah",
+      "target": "آشیانه تعمیر و نگهداری، آماده سازی و محل استقرار جنگنده های F-35، F-16، F-15 و شلتر جنگنده ها",
+      "time": "چهارشنبه ۱۸ شهريور ۱۴۰۵ - ۰۲:۰۷",
+      "wave": "اطلاعیه شماره ۱۳",
+      "weapon": "موشک های بالستیک سوخت جامد و مایع",
+      "dateG": "2026-09-08",
+      "dateP": "۱۷ شهریور ۱۴۰۵",
+      "code": "37392"
+    },
     "errors": [
-      "extraction failed: OpenRouter response had no message content"
+      "time field's embedded date doesn't match this event's date (dateP=۱۷ شهریور ۱۴۰۵): چهارشنبه ۱۸ شهريور ۱۴۰۵ - ۰۲:۰۷"
     ],
     "added_at": "2026-09-09T02:04:27.708Z",
     "issue_number": 69,
-    "last_checked_at": "2026-12-10T12:28:29.594Z",
+    "last_checked_at": "2026-12-11T05:12:25.256Z",
     "loc_candidates": [
       {
         "id": "princeHassan",
@@ -190,25 +204,25 @@
     "pubDate": "23 Sep 2026 02:17:45 +0330",
     "raw_extraction": {
       "wave": "—",
-      "force": "naval",
+      "force": "unknown",
       "source": "sepah",
       "loc": null,
       "loc_raw_text": "مازندران",
       "target": "نامشخص",
       "weapon": "نامشخص",
       "outcome": "نامشخص",
-      "time": "null",
+      "time": "unknown",
       "dateG": "2026-09-22",
       "dateP": "۳۱ شهریور ۱۴۰۵",
       "code": "38105"
     },
     "errors": [
       "loc is null",
-      "invalid time field value: null"
+      "invalid time field value: unknown"
     ],
     "added_at": "2026-09-23T02:29:30.905Z",
     "issue_number": 71,
-    "last_checked_at": "2026-12-10T12:28:51.733Z",
+    "last_checked_at": "2026-12-11T05:13:12.751Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -238,25 +252,9 @@
     "link": "https://sepahnews.ir/fa/news/40277/انهدام-پنج-مهمات-عمل-نکرده-در-پاکدشت",
     "guid": "sepah:https://sepahnews.ir/fa/news/40277/انهدام-پنج-مهمات-عمل-نکرده-در-پاکدشت",
     "pubDate": "25 Oct 2026 22:27:15 +0330",
-    "raw_extraction": {
-      "force": "ground",
-      "loc": null,
-      "loc_raw_text": "شهرستان پاکدشت",
-      "outcome": "five operational sites destroyed",
-      "source": "sepah",
-      "target": "operational sites",
-      "time": "03 Aban 1405, 11:00",
-      "wave": "ground",
-      "weapon": "نامشخص",
-      "dateG": "2026-10-25",
-      "dateP": "۳ آبان ۱۴۰۵",
-      "code": "40277"
-    },
+    "raw_extraction": null,
     "errors": [
-      "wave contains disallowed characters: ground",
-      "loc is null",
-      "invalid time field value: 03 Aban 1405, 11:00",
-      "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
+      "extraction failed: Expected ',' or '}' after property value in JSON at position 34"
     ],
     "added_at": "2026-10-25T20:09:43.953Z",
     "issue_number": 76,
@@ -282,7 +280,7 @@
         "distance": 5
       }
     ],
-    "last_checked_at": "2026-12-10T12:29:17.327Z"
+    "last_checked_at": "2026-12-11T05:23:05.450Z"
   },
   {
     "title": "دشمن به سمتی حمله می کند که آزارش میدهد",
@@ -294,22 +292,22 @@
       "force": "unknown",
       "source": "sepah",
       "loc": null,
-      "loc_raw_text": "فیروزآباد",
+      "loc_raw_text": "شهرستان فیروزآباد، استان فارس",
       "target": "نامشخص",
       "weapon": "نامشخص",
       "outcome": "نامشخص",
-      "time": "1405/08/06",
+      "time": "unknown",
       "dateG": "2026-10-28",
       "dateP": "۶ آبان ۱۴۰۵",
       "code": "40474"
     },
     "errors": [
       "loc is null",
-      "invalid time field value: 1405/08/06"
+      "invalid time field value: unknown"
     ],
     "added_at": "2026-10-28T11:49:36.308Z",
     "issue_number": 77,
-    "last_checked_at": "2026-12-10T12:29:40.631Z",
+    "last_checked_at": "2026-12-11T05:23:20.065Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -345,22 +343,21 @@
       "loc_raw_text": "پایگاه بالگردی الرفاع بحرین",
       "outcome": "successful",
       "source": "sepah",
-      "target": "US radar site",
-      "time": "یکشنبه ۲۴ آبان ۱۴۰۵ - ۰۷:۴۵",
-      "wave": "response",
-      "weapon": "missile",
+      "target": "radar",
+      "time": "07:45",
+      "wave": "aerospace",
+      "weapon": "aircraft",
       "dateG": "2026-11-15",
       "dateP": "۲۴ آبان ۱۴۰۵",
       "code": "41732"
     },
     "errors": [
-      "wave contains disallowed characters: response",
-      "invalid time field value: یکشنبه ۲۴ آبان ۱۴۰۵ - ۰۷:۴۵",
+      "wave contains disallowed characters: aerospace",
       "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
     ],
     "added_at": "2026-11-15T13:11:28.199Z",
     "issue_number": 78,
-    "last_checked_at": "2026-12-10T12:29:58.533Z",
+    "last_checked_at": "2026-12-11T05:23:59.486Z",
     "loc_candidates": [
       {
         "id": "rifa",
