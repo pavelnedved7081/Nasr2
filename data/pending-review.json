@@ -6,25 +6,25 @@
     "pubDate": "30 Aug 2026 23:28:01 +0330",
     "raw_extraction": {
       "wave": "—",
-      "force": "ground",
+      "force": "unknown",
       "source": "sepah",
       "loc": null,
-      "loc_raw_text": "LARK",
-      "target": "Larak Island",
+      "loc_raw_text": "جزیره لارک",
+      "target": "رزمندگان و هموطنان ایرانی",
       "weapon": "نامشخص",
-      "outcome": "casualties",
-      "time": "۲۳:۲۸",
+      "outcome": "شهادت و مجروحیت تنی چند",
+      "time": "۰۸ شهريور ۱۴۰۵ - ۲۳:۲۸",
       "dateG": "2026-08-30",
       "dateP": "۸ شهریور ۱۴۰۵",
       "code": "37135"
     },
     "errors": [
       "loc is null",
-      "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
+      "invalid time field value: ۰۸ شهريور ۱۴۰۵ - ۲۳:۲۸"
     ],
     "added_at": "2026-08-30T20:14:32.213Z",
     "issue_number": 58,
-    "last_checked_at": "2026-12-17T12:02:42.233Z",
+    "last_checked_at": "2026-12-17T21:36:59.903Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -55,26 +55,26 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/37141/وحدت-اسلامی-نه-یک-تاکتیک-مقطعی-بلکه-راهبردی-دائمی-و-ضامن-اقتدار-امت-اسلام-است-شکست-هیمنه-پوشالی-استکبار-حاصل-ایستادگی-و-یکپارچگی-ملت-ایران-است",
     "pubDate": "31 Aug 2026 00:17:16 +0330",
     "raw_extraction": {
-      "wave": "نصر ۲",
-      "force": "ground",
+      "wave": "—",
+      "force": "naval",
       "source": "sepah",
       "loc": null,
       "loc_raw_text": "استان کرمانشاه",
-      "target": "استکبار",
-      "weapon": "تسلیحات پیشرفته",
-      "outcome": "شکست هیمنه پوشالی استکبار",
-      "time": "دوشنبه ۰۹ شهريور ۱۴۰۵ - ۰۰:۱۷",
+      "target": "نامشخص",
+      "weapon": "نامشخص",
+      "outcome": "نامشخص",
+      "time": "null",
       "dateG": "2026-08-30",
       "dateP": "۸ شهریور ۱۴۰۵",
       "code": "37141"
     },
     "errors": [
       "loc is null",
-      "time field's embedded date doesn't match this event's date (dateP=۸ شهریور ۱۴۰۵): دوشنبه ۰۹ شهريور ۱۴۰۵ - ۰۰:۱۷"
+      "invalid time field value: null"
     ],
     "added_at": "2026-08-31T02:11:31.394Z",
     "issue_number": 60,
-    "last_checked_at": "2026-12-17T12:08:49.583Z",
+    "last_checked_at": "2026-12-17T21:37:12.030Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -104,26 +104,26 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/37182/مرکز-تعمیراتی-و-انبارهای-تجهیزات-فنی-ارتش-تروریست-آمریکا-در-اربیل-و-سامانه-هدایت-بالن-جاسوسی-آمریکا-در-پایگاه-منهدم-شد-مخازن-سوخت-این-پایگاه-به-آتش-کشیده-و-تعدادی-از-متجاوزان-به-هلاکت-رسیدند",
     "pubDate": "02 Sep 2026 03:23:26 +0330",
     "raw_extraction": {
-      "wave": "—",
+      "wave": "نصر ۲",
       "force": "ground",
       "source": "sepah",
       "loc": null,
       "loc_raw_text": "اربیل",
-      "target": "ارتش تروریست آمریکا",
+      "target": "پایگاه‌های آمریکایی در اربیل؛ مرکز تعمیراتی و انبارهای تجهیزات فنی ارتش آمریکا، سامانه هدایت بالن جاسوسی آمریکا و مخازن سوخت پایگاه",
       "weapon": "حمله تلفیقی موشکی و پهپادی",
-      "outcome": "نابود شد و منهدم شد؛ مخازن سوخت به آتش کشیده و تعدادی از متجاوزان به هلاکت رساندند",
-      "time": "شب گذشته",
+      "outcome": "نابودی مرکز تعمیراتی و انبارهای تجهیزات فنی، منهدم شدن سامانه هدایت بالن جاسوسی، به آتش کشیده شدن مخازن سوخت و هلاکت تعدادی از متجاوزان آمریکایی",
+      "time": "شب گذشته (انتشار اطلاعیه شماره ۶: چهارشنبه ۱۱ شهریور ۱۴۰۵ - ساعت ۰۳:۲۳)",
       "dateG": "2026-09-01",
       "dateP": "۱۰ شهریور ۱۴۰۵",
       "code": "37182"
     },
     "errors": [
       "loc is null",
-      "invalid time field value: شب گذشته"
+      "invalid time field value: شب گذشته (انتشار اطلاعیه شماره ۶: چهارشنبه ۱۱ شهریور ۱۴۰۵ - ساعت ۰۳:۲۳)"
     ],
     "added_at": "2026-09-02T01:52:53.595Z",
     "issue_number": 63,
-    "last_checked_at": "2026-12-17T12:13:13.914Z",
+    "last_checked_at": "2026-12-17T21:37:37.714Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -153,13 +153,13 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/37392/آشیانه-تعمیر-و-نگهداری-آماده-سازی-و-محل-استقرار-جنگنده-های-f-35-f-16-f-15-و-شلتر-جنگنده-ها-مورد-هدف-قرارگرفت",
     "pubDate": "09 Sep 2026 02:07:10 +0330",
     "raw_extraction": {
-      "wave": "یاحیدر کرار",
+      "wave": "YaHaydarKarar",
       "force": "aerospace",
       "source": "sepah",
       "loc": "alAzraq",
       "loc_raw_text": "پایگاه آمریکائی الازرق اردن",
-      "target": "آشیانه تعمیر و نگهداری، آماده سازی و محل استقرار جنگنده‌های F-35، F-16، F-15 و شلتر جنگنده‌ها",
-      "weapon": "موشک‌های بالستیک سوخت جامد و مایع",
+      "target": "آشیانه تعمیر و نگهداری، آماده سازی و محل استقرار جنگنده های F-35 ،F-16 ،F-15 و شلتر جنگنده ها",
+      "weapon": "موشک های بالستیک سوخت جامد و مایع",
       "outcome": "خسارات سنگینی به دشمن عنود وارد آمده است",
       "time": "1405/06/18 02:07",
       "dateG": "2026-09-08",
@@ -167,11 +167,12 @@
       "code": "37392"
     },
     "errors": [
+      "wave contains disallowed characters: YaHaydarKarar",
       "invalid time field value: 1405/06/18 02:07"
     ],
     "added_at": "2026-09-09T02:04:27.708Z",
     "issue_number": 69,
-    "last_checked_at": "2026-12-17T12:13:41.913Z",
+    "last_checked_at": "2026-12-17T21:38:08.617Z",
     "loc_candidates": [
       {
         "id": "princeHassan",
@@ -200,27 +201,13 @@
     "link": "https://sepahnews.ir/fa/news/38105/خون-شهدا-همچنان-حیات-بخش-جامعه-و-عامل-شکست-نقشه-های-دشمن-است",
     "guid": "sepah:https://sepahnews.ir/fa/news/38105/خون-شهدا-همچنان-حیات-بخش-جامعه-و-عامل-شکست-نقشه-های-دشمن-است",
     "pubDate": "23 Sep 2026 02:17:45 +0330",
-    "raw_extraction": {
-      "wave": "—",
-      "force": "unknown",
-      "source": "sepah",
-      "loc": null,
-      "loc_raw_text": "نزدیکی محل استقرار رزمندگان",
-      "target": "محل استقرار رزمندگان ایرانی (مجموعه‌های موشکی و پهپادی)",
-      "weapon": "موشک",
-      "outcome": "تعدادی از نیروها مجروح شدند؛ اما نیروها با وجود اصابت‌های متعدد، مسیر مأموریت را ادامه دادند و برای مأموریت بعدی اعلام آمادگی کردند",
-      "time": "unknown",
-      "dateG": "2026-09-22",
-      "dateP": "۳۱ شهریور ۱۴۰۵",
-      "code": "38105"
-    },
+    "raw_extraction": null,
     "errors": [
-      "loc is null",
-      "invalid time field value: unknown"
+      "extraction failed: OpenRouter response had no message content"
     ],
     "added_at": "2026-09-23T02:29:30.905Z",
     "issue_number": 71,
-    "last_checked_at": "2026-12-17T12:17:17.097Z",
+    "last_checked_at": "2026-12-17T21:38:41.629Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -251,22 +238,22 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/40277/انهدام-پنج-مهمات-عمل-نکرده-در-پاکدشت",
     "pubDate": "25 Oct 2026 22:27:15 +0330",
     "raw_extraction": {
-      "wave": "انهدام",
+      "wave": "نصر ۲",
       "force": "unknown",
       "source": "sepah",
       "loc": null,
-      "loc_raw_text": "شهرستان پاکدشت",
+      "loc_raw_text": "پاکدشت",
       "target": "مهمات عمل‌نکرده",
-      "weapon": "انفجار",
-      "outcome": "انهدام",
-      "time": "سوم آبان ۱۴۰۵، ساعت ۱۱:۰۰",
+      "weapon": "پدافند غیرعامل",
+      "outcome": "مهمات عمل‌نکرده منهدم شد",
+      "time": "۳ آبان ۱۴۰۵ ساعت ۱۱",
       "dateG": "2026-10-25",
       "dateP": "۳ آبان ۱۴۰۵",
       "code": "40277"
     },
     "errors": [
       "loc is null",
-      "invalid time field value: سوم آبان ۱۴۰۵، ساعت ۱۱:۰۰"
+      "invalid time field value: ۳ آبان ۱۴۰۵ ساعت ۱۱"
     ],
     "added_at": "2026-10-25T20:09:43.953Z",
     "issue_number": 76,
@@ -292,7 +279,7 @@
         "distance": 5
       }
     ],
-    "last_checked_at": "2026-12-17T12:17:34.968Z"
+    "last_checked_at": "2026-12-17T21:39:04.979Z"
   },
   {
     "title": "دشمن به سمتی حمله می کند که آزارش میدهد",
@@ -300,26 +287,26 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/40474/دشمن-به-سمتی-حمله-می-کند-که-آزارش-میدهد",
     "pubDate": "28 Oct 2026 10:53:29 +0330",
     "raw_extraction": {
-      "wave": "نصر ۲",
-      "force": "unknown",
+      "wave": "—",
+      "force": "ground",
       "source": "sepah",
       "loc": null,
       "loc_raw_text": "شهرستان فیروزآباد",
-      "target": "دشمن به سمت روحانیت و سپاه حمله کرده است",
-      "weapon": "حمله نرم و رسانه‌ای",
-      "outcome": "جذب حضور حداکثری در میادین شهرها و حفظ نسل جوان",
-      "time": "چهارشنبه ۰۶ آبان ۱۴۰۵ - ۱۰:۵۳",
+      "target": "نامشخص",
+      "weapon": "نامشخص",
+      "outcome": "نامشخص",
+      "time": "null",
       "dateG": "2026-10-28",
       "dateP": "۶ آبان ۱۴۰۵",
       "code": "40474"
     },
     "errors": [
       "loc is null",
-      "invalid time field value: چهارشنبه ۰۶ آبان ۱۴۰۵ - ۱۰:۵۳"
+      "invalid time field value: null"
     ],
     "added_at": "2026-10-28T11:49:36.308Z",
     "issue_number": 77,
-    "last_checked_at": "2026-12-17T12:19:16.404Z",
+    "last_checked_at": "2026-12-17T21:39:19.533Z",
     "loc_candidates": [
       {
         "id": "duqm",
