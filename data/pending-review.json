@@ -5,26 +5,26 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/37135/تجاوز-دشمن-تروریست-در-جزیره-لارک-همراه-با-تنبیه-متجاوز-پاسخ-داده-خواهد-شد",
     "pubDate": "30 Aug 2026 23:28:01 +0330",
     "raw_extraction": {
-      "wave": "نصر ۲",
+      "wave": "—",
       "force": "unknown",
       "source": "sepah",
       "loc": null,
       "loc_raw_text": "جزیره لارک",
-      "target": "آمریکایی - صهیونی",
+      "target": "جزیره لارک",
       "weapon": "نامشخص",
-      "outcome": "شهادت و مجروحیت چند تن",
-      "time": "۱۴۰۵-۰۸-۰۸ شهريور",
+      "outcome": "شهادت و مجروحیت تنی چند از رزمندگان و هموطنان",
+      "time": "۰۸ شهريور ۱۴۰۵",
       "dateG": "2026-08-30",
       "dateP": "۸ شهریور ۱۴۰۵",
       "code": "37135"
     },
     "errors": [
       "loc is null",
-      "invalid time field value: ۱۴۰۵-۰۸-۰۸ شهريور"
+      "invalid time field value: ۰۸ شهريور ۱۴۰۵"
     ],
     "added_at": "2026-08-30T20:14:32.213Z",
     "issue_number": 58,
-    "last_checked_at": "2026-12-19T02:59:35.049Z",
+    "last_checked_at": "2026-12-19T11:12:22.788Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -59,23 +59,22 @@
       "force": "unknown",
       "source": "sepah",
       "loc": null,
-      "loc_raw_text": "میدان فردوسی، کرمانشاه، ایران",
+      "loc_raw_text": "کرمانشاه (اجتماع مردم کرمانشاه در میدان فردوسی)",
       "target": "نامشخص",
       "weapon": "نامشخص",
-      "outcome": "ceremony_speech",
-      "time": "دوشنبه ۰۹ شهريور ۱۴۰۵ - ۰۰:۱۷",
+      "outcome": "نامشخص",
+      "time": "null",
       "dateG": "2026-08-30",
       "dateP": "۸ شهریور ۱۴۰۵",
       "code": "37141"
     },
     "errors": [
       "loc is null",
-      "time field's embedded date doesn't match this event's date (dateP=۸ شهریور ۱۴۰۵): دوشنبه ۰۹ شهريور ۱۴۰۵ - ۰۰:۱۷",
-      "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
+      "invalid time field value: null"
     ],
     "added_at": "2026-08-31T02:11:31.394Z",
     "issue_number": 60,
-    "last_checked_at": "2026-12-19T02:59:52.141Z",
+    "last_checked_at": "2026-12-19T11:12:35.119Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -108,25 +107,24 @@
       "force": "ground",
       "loc": null,
       "loc_raw_text": "اربیل",
-      "outcome": "base destroyed, surveillance system destroyed, fuel depots burned, attackers killed",
+      "outcome": "center destroyed, fuel depots burned, attackers killed",
       "source": "sepah",
-      "target": "american base",
-      "time": "11 Shahrivar 1405 03:23",
-      "wave": "ground",
-      "weapon": "missile and drone",
+      "target": "American military equipment center and surveillance system",
+      "time": "03:23",
+      "wave": "attack",
+      "weapon": "missile and aircraft",
       "dateG": "2026-09-01",
       "dateP": "۱۰ شهریور ۱۴۰۵",
       "code": "37182"
     },
     "errors": [
-      "wave contains disallowed characters: ground",
+      "wave contains disallowed characters: attack",
       "loc is null",
-      "invalid time field value: 11 Shahrivar 1405 03:23",
       "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
     ],
     "added_at": "2026-09-02T01:52:53.595Z",
     "issue_number": 63,
-    "last_checked_at": "2026-12-19T03:00:14.218Z",
+    "last_checked_at": "2026-12-19T11:12:46.972Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -156,27 +154,25 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/37392/آشیانه-تعمیر-و-نگهداری-آماده-سازی-و-محل-استقرار-جنگنده-های-f-35-f-16-f-15-و-شلتر-جنگنده-ها-مورد-هدف-قرارگرفت",
     "pubDate": "09 Sep 2026 02:07:10 +0330",
     "raw_extraction": {
+      "wave": "تنبیه متجاوز",
       "force": "aerospace",
-      "loc": "alAzraq",
-      "loc_raw_text": "الازرق اردن",
-      "outcome": "significant damage to enemy",
       "source": "sepah",
-      "target": "F-35, F-16, F-15 and Shalter fighter jets",
+      "loc": "alAzraq",
+      "loc_raw_text": "پایگاه آمریکائی الازرق اردن",
+      "target": "آشیانه تعمیر و نگهداری، آماده سازی و محل استقرار جنگنده های F-35 ,F-16 ,F-15 و شلتر جنگنده ها",
+      "weapon": "موشک‌های بالستیک سوخت جامد و مایع",
+      "outcome": "مورد اصابت قرارگرفت و خسارات سنگینی به دشمن",
       "time": "چهارشنبه ۱۸ شهريور ۱۴۰۵ - ۰۲:۰۷",
-      "wave": "aerospace",
-      "weapon": "ballistic missiles",
       "dateG": "2026-09-08",
       "dateP": "۱۷ شهریور ۱۴۰۵",
       "code": "37392"
     },
     "errors": [
-      "wave contains disallowed characters: aerospace",
-      "time field's embedded date doesn't match this event's date (dateP=۱۷ شهریور ۱۴۰۵): چهارشنبه ۱۸ شهريور ۱۴۰۵ - ۰۲:۰۷",
-      "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
+      "time field's embedded date doesn't match this event's date (dateP=۱۷ شهریور ۱۴۰۵): چهارشنبه ۱۸ شهريور ۱۴۰۵ - ۰۲:۰۷"
     ],
     "added_at": "2026-09-09T02:04:27.708Z",
     "issue_number": 69,
-    "last_checked_at": "2026-12-19T03:00:30.319Z",
+    "last_checked_at": "2026-12-19T11:16:12.241Z",
     "loc_candidates": [
       {
         "id": "princeHassan",
@@ -206,27 +202,26 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/38105/خون-شهدا-همچنان-حیات-بخش-جامعه-و-عامل-شکست-نقشه-های-دشمن-است",
     "pubDate": "23 Sep 2026 02:17:45 +0330",
     "raw_extraction": {
-      "force": "ground",
-      "loc": null,
-      "loc_raw_text": "منطقه‌ای از مازندران",
-      "outcome": "success",
+      "wave": "—",
+      "force": "unknown",
       "source": "sepah",
-      "target": "aerospace",
-      "time": "02:17",
-      "wave": "ground",
-      "weapon": "missile",
+      "loc": null,
+      "loc_raw_text": "نزدیکی محل استقرار رزمندگان",
+      "target": "نیروها",
+      "weapon": "گلوله خمپاره‌ای",
+      "outcome": "شهادت یا مجروح شدن",
+      "time": "در جنگ اخیر",
       "dateG": "2026-09-22",
       "dateP": "۳۱ شهریور ۱۴۰۵",
       "code": "38105"
     },
     "errors": [
-      "wave contains disallowed characters: ground",
       "loc is null",
-      "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
+      "invalid time field value: در جنگ اخیر"
     ],
     "added_at": "2026-09-23T02:29:30.905Z",
     "issue_number": 71,
-    "last_checked_at": "2026-12-19T03:01:02.168Z",
+    "last_checked_at": "2026-12-19T11:16:39.991Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -257,22 +252,24 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/40277/انهدام-پنج-مهمات-عمل-نکرده-در-پاکدشت",
     "pubDate": "25 Oct 2026 22:27:15 +0330",
     "raw_extraction": {
-      "wave": "—",
+      "wave": "Iran-Iraq War",
       "force": "ground",
       "source": "sepah",
       "loc": null,
-      "loc_raw_text": "شهرستان پاکدشت، استان تهران، ایران",
+      "loc_raw_text": "شهرستان پاکدشت",
       "target": "مهمات عمل‌نکرده",
-      "weapon": "نامشخص",
-      "outcome": "انهدام پنج مهمات عمل‌نکرده",
-      "time": "1405/08/03 11:00",
+      "weapon": "فорс",
+      "outcome": "destroyed",
+      "time": "یکشنبه ۳ آبان ۱۴۰۵ ساعت ۱۱",
       "dateG": "2026-10-25",
       "dateP": "۳ آبان ۱۴۰۵",
       "code": "40277"
     },
     "errors": [
+      "wave contains disallowed characters: Iran-Iraq War",
       "loc is null",
-      "invalid time field value: 1405/08/03 11:00"
+      "invalid time field value: یکشنبه ۳ آبان ۱۴۰۵ ساعت ۱۱",
+      "target/weapon/outcome text looks corrupted/garbled (unexpected script mixing)"
     ],
     "added_at": "2026-10-25T20:09:43.953Z",
     "issue_number": 76,
@@ -298,7 +295,7 @@
         "distance": 5
       }
     ],
-    "last_checked_at": "2026-12-19T03:01:28.390Z"
+    "last_checked_at": "2026-12-19T11:17:24.263Z"
   },
   {
     "title": "دشمن به سمتی حمله می کند که آزارش میدهد",
@@ -307,11 +304,11 @@
     "pubDate": "28 Oct 2026 10:53:29 +0330",
     "raw_extraction": {
       "wave": "—",
-      "force": "unknown",
+      "force": "ground",
       "source": "sepah",
       "loc": null,
       "loc_raw_text": "شهرستان فیروزآباد",
-      "target": "روحانیت و سپاه",
+      "target": "نامشخص",
       "weapon": "نامشخص",
       "outcome": "نامشخص",
       "time": "چهارشنبه ۰۶ آبان ۱۴۰۵ - ۱۰:۵۳",
@@ -325,7 +322,7 @@
     ],
     "added_at": "2026-10-28T11:49:36.308Z",
     "issue_number": 77,
-    "last_checked_at": "2026-12-19T03:07:26.947Z",
+    "last_checked_at": "2026-12-19T11:21:49.696Z",
     "loc_candidates": [
       {
         "id": "duqm",
