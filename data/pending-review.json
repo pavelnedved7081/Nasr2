@@ -6,13 +6,13 @@
     "pubDate": "30 Aug 2026 23:28:01 +0330",
     "raw_extraction": {
       "wave": "—",
-      "force": "unknown",
+      "force": "naval",
       "source": "sepah",
       "loc": null,
       "loc_raw_text": "جزیره لارک",
       "target": "نامشخص",
       "weapon": "نامشخص",
-      "outcome": "شهادت و مجروحیت تنی چند از رزمندگان و هموطنان",
+      "outcome": "نامشخص",
       "time": "۲۳:۲۸",
       "dateG": "2026-08-30",
       "dateP": "۸ شهریور ۱۴۰۵",
@@ -23,7 +23,7 @@
     ],
     "added_at": "2026-08-30T20:14:32.213Z",
     "issue_number": 58,
-    "last_checked_at": "2026-12-19T20:41:07.394Z",
+    "last_checked_at": "2026-12-20T02:45:13.625Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -58,22 +58,23 @@
       "force": "unknown",
       "source": "sepah",
       "loc": null,
-      "loc_raw_text": "کرمانشاه",
-      "target": "نامشخص",
+      "loc_raw_text": "میدان فردوسی",
+      "target": "global_arrogance",
       "weapon": "نامشخص",
-      "outcome": "نامشخص",
-      "time": "۱۴۰۵/۰۹/۰۹ ۰۰:۱۷",
+      "outcome": "defeat",
+      "time": "دوشنبه ۰۹ شهريور ۱۴۰۵ - ۰۰:۱۷",
       "dateG": "2026-08-30",
       "dateP": "۸ شهریور ۱۴۰۵",
       "code": "37141"
     },
     "errors": [
       "loc is null",
-      "invalid time field value: ۱۴۰۵/۰۹/۰۹ ۰۰:۱۷"
+      "time field's embedded date doesn't match this event's date (dateP=۸ شهریور ۱۴۰۵): دوشنبه ۰۹ شهريور ۱۴۰۵ - ۰۰:۱۷",
+      "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
     ],
     "added_at": "2026-08-31T02:11:31.394Z",
     "issue_number": 60,
-    "last_checked_at": "2026-12-19T20:41:21.106Z",
+    "last_checked_at": "2026-12-20T02:45:56.395Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -108,9 +109,9 @@
       "source": "sepah",
       "loc": null,
       "loc_raw_text": "اربیل",
-      "target": "ارتش تروریست آمریکا",
-      "weapon": "موشکی و پهپادی",
-      "outcome": "نابودی مرکز تعمیراتی و انبارهای تجهیزات فنی، منهدم شدن سامانه هدایت بالن جاسوسی، آتش کشیده شدن مخازن سوخت و کشته یا هلاکت تعدادی از متجاوزان",
+      "target": "American base in Erbil",
+      "weapon": "missile and drone",
+      "outcome": "Maintenance center and technical equipment storage destroyed; guidance system demolished; fuel tanks set on fire; some US personnel killed",
       "time": "چهارشنبه ۱۱ شهريور ۱۴۰۵ - ۰۳:۲۳",
       "dateG": "2026-09-01",
       "dateP": "۱۰ شهریور ۱۴۰۵",
@@ -118,11 +119,12 @@
     },
     "errors": [
       "loc is null",
-      "time field's embedded date doesn't match this event's date (dateP=۱۰ شهریور ۱۴۰۵): چهارشنبه ۱۱ شهريور ۱۴۰۵ - ۰۳:۲۳"
+      "time field's embedded date doesn't match this event's date (dateP=۱۰ شهریور ۱۴۰۵): چهارشنبه ۱۱ شهريور ۱۴۰۵ - ۰۳:۲۳",
+      "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
     ],
     "added_at": "2026-09-02T01:52:53.595Z",
     "issue_number": 63,
-    "last_checked_at": "2026-12-19T20:46:16.435Z",
+    "last_checked_at": "2026-12-20T02:46:33.763Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -155,24 +157,24 @@
       "force": "aerospace",
       "loc": "alAzraq",
       "loc_raw_text": "پایگاه آمریکایی الازرق اردن",
-      "outcome": "enemy suffered heavy losses",
+      "outcome": "significant losses",
       "source": "sepah",
-      "target": "F-35,F-16,F-15,F-14",
-      "time": "1405/08/18 02:07",
-      "wave": "aerospace",
-      "weapon": "ballistic missile",
+      "target": "F-35, F-16, F-15 and hangar",
+      "time": "چهارشنبه ۱۸ شهريور ۱۴۰۵ - ۰۲:۰۷",
+      "wave": "missile",
+      "weapon": "missile",
       "dateG": "2026-09-08",
       "dateP": "۱۷ شهریور ۱۴۰۵",
       "code": "37392"
     },
     "errors": [
-      "wave contains disallowed characters: aerospace",
-      "invalid time field value: 1405/08/18 02:07",
+      "wave contains disallowed characters: missile",
+      "time field's embedded date doesn't match this event's date (dateP=۱۷ شهریور ۱۴۰۵): چهارشنبه ۱۸ شهريور ۱۴۰۵ - ۰۲:۰۷",
       "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
     ],
     "added_at": "2026-09-09T02:04:27.708Z",
     "issue_number": 69,
-    "last_checked_at": "2026-12-19T20:46:46.614Z",
+    "last_checked_at": "2026-12-20T02:46:52.844Z",
     "loc_candidates": [
       {
         "id": "princeHassan",
@@ -202,26 +204,27 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/38105/خون-شهدا-همچنان-حیات-بخش-جامعه-و-عامل-شکست-نقشه-های-دشمن-است",
     "pubDate": "23 Sep 2026 02:17:45 +0330",
     "raw_extraction": {
-      "force": "joint",
+      "force": "ground",
       "loc": null,
-      "loc_raw_text": "منطقة‌ای از مازندران",
-      "outcome": "نامشخص",
+      "loc_raw_text": "مازندران",
+      "outcome": "casualties",
       "source": "sepah",
-      "target": "نامشخص",
-      "time": "02:17 01 مهر 1405",
-      "wave": "—",
-      "weapon": "aerospace",
+      "target": "ground",
+      "time": "02:17",
+      "wave": "aerospace",
+      "weapon": "missile",
       "dateG": "2026-09-22",
       "dateP": "۳۱ شهریور ۱۴۰۵",
       "code": "38105"
     },
     "errors": [
+      "wave contains disallowed characters: aerospace",
       "loc is null",
-      "invalid time field value: 02:17 01 مهر 1405"
+      "target/weapon/outcome text is majority Latin-script (likely untranslated/English output)"
     ],
     "added_at": "2026-09-23T02:29:30.905Z",
     "issue_number": 71,
-    "last_checked_at": "2026-12-19T20:47:04.063Z",
+    "last_checked_at": "2026-12-20T02:47:20.279Z",
     "loc_candidates": [
       {
         "id": "duqm",
@@ -252,23 +255,22 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/40277/انهدام-پنج-مهمات-عمل-نکرده-در-پاکدشت",
     "pubDate": "25 Oct 2026 22:27:15 +0330",
     "raw_extraction": {
-      "wave": "—",
+      "wave": "نصر ۲",
       "force": "ground",
       "source": "sepah",
       "loc": null,
-      "loc_raw_text": "شهرستان پاکدشت (استان تهران)",
+      "loc_raw_text": "شهرستان پاکدشت",
       "target": "پنج مهمات عمل‌نکرده ناشی از تجاوز آمریکایی-صهیونیستی",
-      "weapon": "",
-      "outcome": "انهدام پنج مهمات عمل‌نکرده؛ عملیات انهدام در روزهای آینده ادامه خواهد داشت",
-      "time": "یکشنبه ۳ آبان ۱۴۰۵، ساعت ۱۱",
+      "weapon": "انهدام فنی (انفجار کنترل‌شده)",
+      "outcome": "پنج مهمات عمل‌نکرده با موفقیت منهدم شد؛ احتمال شناسایی و انهدام موارد دیگر در روزهای آینده وجود دارد و عملیات ادامه خواهد یافت",
+      "time": "یکشنبه ۳ آبان ۱۴۰۵، ساعت ۱۱:۰۰",
       "dateG": "2026-10-25",
       "dateP": "۳ آبان ۱۴۰۵",
       "code": "40277"
     },
     "errors": [
-      "missing/empty required field: weapon",
       "loc is null",
-      "invalid time field value: یکشنبه ۳ آبان ۱۴۰۵، ساعت ۱۱"
+      "invalid time field value: یکشنبه ۳ آبان ۱۴۰۵، ساعت ۱۱:۰۰"
     ],
     "added_at": "2026-10-25T20:09:43.953Z",
     "issue_number": 76,
@@ -294,7 +296,7 @@
         "distance": 5
       }
     ],
-    "last_checked_at": "2026-12-19T20:48:38.080Z"
+    "last_checked_at": "2026-12-20T02:47:47.298Z"
   },
   {
     "title": "دشمن به سمتی حمله می کند که آزارش میدهد",
@@ -302,26 +304,26 @@
     "guid": "sepah:https://sepahnews.ir/fa/news/40474/دشمن-به-سمتی-حمله-می-کند-که-آزارش-میدهد",
     "pubDate": "28 Oct 2026 10:53:29 +0330",
     "raw_extraction": {
-      "wave": "—",
       "force": "unknown",
-      "source": "sepah",
       "loc": null,
-      "loc_raw_text": "پایه های شهرستان فیروزآباد",
-      "target": "نامشخص",
-      "weapon": "نامشخص",
+      "loc_raw_text": "فیروزآباد",
       "outcome": "نامشخص",
-      "time": "چهارشنبه ۰۶ آبان ۱۴۰۵ - ۱۰:۵۳",
+      "source": "sepah",
+      "target": "کشورمان",
+      "time": "1405-11-06 10:53",
+      "wave": "—",
+      "weapon": "نامشخص",
       "dateG": "2026-10-28",
       "dateP": "۶ آبان ۱۴۰۵",
       "code": "40474"
     },
     "errors": [
       "loc is null",
-      "invalid time field value: چهارشنبه ۰۶ آبان ۱۴۰۵ - ۱۰:۵۳"
+      "invalid time field value: 1405-11-06 10:53"
     ],
     "added_at": "2026-10-28T11:49:36.308Z",
     "issue_number": 77,
-    "last_checked_at": "2026-12-19T20:49:11.910Z",
+    "last_checked_at": "2026-12-20T02:48:04.595Z",
     "loc_candidates": [
       {
         "id": "duqm",
